@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Whiplash - Master the Art of Music
 
-## Getting Started
+A modern, interactive music learning platform built with Next.js, designed to help musicians of all levels enhance their skills through comprehensive courses, webinars, and expert instruction.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 🎵 Comprehensive Music Education
+- **Diverse Course Catalog**: From guitar fundamentals to advanced vocal techniques, covering all major instruments and music theory
+- **Interactive Learning**: Engaging UI components with hover effects, animations, and responsive design
+- **Expert Instructors**: Learn from experienced musicians and industry professionals
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 📚 Course Categories
+- Guitar Fundamentals
+- Piano for Beginners
+- Advanced Vocal Techniques
+- Drumming Mastery
+- Jazz Improvisation
+- Music Production
+- Songwriting Essentials
+- Electronic Music Production
+- Classical Music History
+- Blues Guitar Techniques
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🎯 Key Functionality
+- **Featured Courses**: Highlighted premium courses with detailed descriptions
+- **Upcoming Webinars**: Live sessions on advanced topics like live performance techniques and digital marketing
+- **Testimonials**: Real user feedback and success stories
+- **Why Choose Us**: Platform benefits and unique selling points
+- **Instructor Profiles**: Detailed information about music educators
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🎨 Modern UI/UX
+- **Dark Theme**: Sleek black background with gradient text effects
+- **Animations**: Smooth hover effects and motion animations using Framer Motion
+- **Responsive Design**: Optimized for desktop, tablet, and mobile devices
+- **Interactive Components**: 3D card effects, moving borders, and animated tooltips
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework**: Next.js 16.1.1
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: Motion (Framer Motion)
+- **Icons**: Lucide React
+- **Font**: Geist (optimized by Next.js)
+- **Linting**: ESLint
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Key Components
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### UI Components
+- **3D Card**: Interactive course cards with hover effects
+- **Hover Effect**: Animated card grids for webinars
+- **Moving Border**: Dynamic button borders
+- **Spotlight**: Background lighting effects
+- **Infinite Moving Cards**: Scrolling testimonial cards
 
-## Deploy on Vercel
+### Page Components
+- **HeroSection**: Landing page with call-to-action
+- **FeaturedCourses**: Course showcase
+- **UpcomingWebinars**: Webinar listings
+- **Instructors**: Teacher profiles
+- **TestimonialCards**: User reviews
+- **WhyChooseUs**: Platform benefits
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📱 Responsive Design
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The application is fully responsive and optimized for:
+- Desktop (1024px+)
+- Tablet (768px - 1023px)
+- Mobile (320px - 767px)
+
+## 🎨 Customization
+
+### Styling
+- Uses Tailwind CSS for utility-first styling
+- Custom gradients and animations
+- Dark theme optimized
+
+### Animations
+- Framer Motion for smooth transitions
+- Hover effects on interactive elements
+- Loading animations
+
+## Reference
+NextJS music academy project | Chai aur NextJS - By Hitesh Choudhary
+- https://www.youtube.com/playlist?list=PLu71SKxNbfoDWGIwaEwhTUR40AbH8qsTo
